@@ -1,4 +1,4 @@
-These [remote control wireless massage eggs](https://www.youtube.com/watch?v=43SdIPRpT-c)] are somewhat ubiquitous as sex toys that come in minor variations, they are sold around the internet and in local sex shops. We sold over 50 at camp for the bulk price plus shipping expenses, but are now out of the sex toy retail business until further notice.
+These [remote control wireless massage eggs](https://www.youtube.com/watch?v=43SdIPRpT-c) are somewhat ubiquitous as sex toys that come in minor variations, they are sold around the internet and in local sex shops. We sold over 50 at camp for the bulk price plus shipping expenses, but are now out of the sex toy retail business until further notice.
 If you would like to order your own, the cheapest single item deals appear to be at AliExpress for about 2.50 Euro per set. Beware of sellers with low feedback scores and look out for sales.
 
 These seem legit:
@@ -13,10 +13,10 @@ The radios are tuned to 433.92 MHz, the modulation is simply ASK/OOK (amplitude 
 There are three commands on the remote, encoded with Non-Return-to-Zero (NRZ) or 'raw' coding.
 The commands are as follows (highest, leftmost bit transmitted first):
 
-  Command prefix: 0xf1145
-  Step up/on:     either 0x511115 or 0x454511 or 0x514451
-  Step down:      either 0x444455 or 0x515511 or 0x151445 or 0x445151
-  Max power/off:  either 0x544445 or 0x551111
+`  Command prefix: 0xf1145`
+`  Step up/on:     either 0x511115 or 0x454511 or 0x514451`
+`  Step down:      either 0x444455 or 0x515511 or 0x151445 or 0x445151`
+`  Max power/off:  either 0x544445 or 0x551111`
 
 The commands are normally transmitted 8 times with an interval of 0.72 ms (720 us) to account for bad reception, and for the next same button press an alternate command code will be sent.
 
@@ -24,10 +24,10 @@ The commands are normally transmitted 8 times with an interval of 0.72 ms (720 u
 Disassembly of the egg is fairly easy, once you've carefully removed and slid down the rubber plug that keeps the antenna wire water proofed (otherwise you might snap it off, which is also not a big deal). It's probably easiest for later re-assembly if you don't take it off the wire completely. Once you have enough of the wire cleared and moving freely, you can simply slide the battery/motor enclosure out of the egg part and access the tiny PCB on top.
 The pinning of the MCU in the little SOIC-8-N package is as follows:
 
-     VCC 1  8 GND
-  UHF IN 2  7 GND
- PWM OUT 3  6 GND
-     GND 4  5 GND
+`     VCC 1  8 GND`
+`  UHF IN 2  7 GND`
+` PWM OUT 3  6 GND`
+`     GND 4  5 GND`
 
-We think, purely by making an educated guess from how the MCU is wired, the chip might be a [http://www.microchip.com/wwwproducts/Devices.aspx?product=PIC12F675 PIC12F675].
+We think, purely by making an educated guess from how the MCU is wired, the chip might be a [PIC12F675](http://www.microchip.com/wwwproducts/Devices.aspx?product=PIC12F675).
 Any help with dumping or reflashing of these chips would be greatly appreciated. We are not sure how they are programmed in-circuit yet.
