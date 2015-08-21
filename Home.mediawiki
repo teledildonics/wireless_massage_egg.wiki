@@ -22,8 +22,6 @@ The commands are normally transmitted 8 times with an interval of 0.72 ms (720 u
 
 ===Hardware analysis===
 
-[[File:Wireless_massage_egg_pcb.jpg|thumb |alt=Wireless massage egg PCB|The PCB inside the egg]]
-
 Disassembly of the egg is fairly easy, once you've carefully removed and slid down the rubber plug that keeps the antenna wire water proofed (otherwise you might snap it off, which is also not a big deal). It's probably easiest for later re-assembly if you don't take it off the wire completely. Once you have enough of the wire cleared and moving freely, you can simply slide the battery/motor enclosure out of the egg part and access the tiny PCB on top.
 The pinning of the MCU in the little SOIC-8-N package is as follows:
 
@@ -34,6 +32,3 @@ The pinning of the MCU in the little SOIC-8-N package is as follows:
 
 We think, purely by making an educated guess from how the MCU is wired, the chip might be a [http://www.microchip.com/wwwproducts/Devices.aspx?product=PIC12F675 PIC12F675].
 Any help with dumping or reflashing of these chips would be greatly appreciated. We are not sure how they are programmed in-circuit yet.
-
-===Software===
-Is now all hosted at [https://github.com/teledildonics/wireless_massage_egg], including a GRC sketch that will work with the hackRF/rad1o badge.
